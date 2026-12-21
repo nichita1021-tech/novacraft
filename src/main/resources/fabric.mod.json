@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"novacraft","version":"0.1","name":"Nova Craft","environment":"client",
+"entrypoints":{"client":["nova.Nova"]},
+"depends":{"minecraft":"1.21.1","fabricloader":">=0.16.0","fabric-api":"*"}}
